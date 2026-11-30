@@ -125,6 +125,29 @@ const PROJECTS_DATA = [
       'Responsive Dashboard Grid — Desktop-first analytics layout adapted for tablet and mobile viewports.'
     ],
     artworkType: 'ISOBAR_CONTOUR'
+  },
+  {
+    id: 'packpool',
+    number: '06',
+    title: 'PACKPOOL',
+    alias: 'COLLECTIVE MANUFACTURING',
+    subtitle: 'B2B Collective Packaging Production Platform',
+    status: 'ACTIVE DEVELOPMENT — PUBLIC REPOSITORY',
+    category: 'Full-Stack B2B SaaS & Industrial Collaboration',
+    year: '2026',
+    brief: 'A B2B platform that helps small businesses combine compatible packaging demand into shared factory production runs.',
+    stack: ['React', 'TypeScript', 'Vite', 'Java 25', 'Spring Boot', 'GraphQL', 'PostgreSQL', 'Flyway'],
+    problem: 'Independent brands can struggle with factory minimums and high per-unit costs, while manufacturers need consolidated demand and clear technical specifications.',
+    solution: 'PackPool organizes compatible packaging requirements into production pools that track shared specifications, participant quantities, target volumes, factory approvals, and volume-based price tiers.',
+    contribution: 'Designed and built the full-stack application, including its trilingual responsive interface, Java GraphQL API, authentication flows, and PostgreSQL-backed domain model.',
+    keyFeatures: [
+      'Shared Production Pools — Combine compatible demand across brands while preserving each brand’s identity.',
+      'Structured Specifications — Capture materials, dimensions, printing, and finishing details for factory review.',
+      'Volume Tiers & Factory Workflow — Track target quantities, factory approvals, and per-unit price tiers.',
+      'Role-Aware Workspaces — Provide separate workflows for businesses, factory managers, and administrators.',
+      'Trilingual UX — Responsive interface in Tunisian Arabic, English, and French, with RTL support.'
+    ],
+    artworkType: 'POOL_NETWORK'
   }
 ];
 
@@ -273,6 +296,37 @@ const ProjectArtwork = ({ type, title }: { type: string; title: string }) => {
           <circle cx="240" cy="140" r="4" fill="#C8F169" />
           <text x="250" y="135" fill="#C8F169" fontSize="9" fontFamily="DM Mono">1013 HPA</text>
           <text x="30" y="40" fill="#92958A" fontSize="9" fontFamily="DM Mono">ISOBAR CONTOURS / METEONA</text>
+        </svg>
+      )}
+
+      {type === 'POOL_NETWORK' && (
+        <svg className="w-full h-full max-h-[380px] p-6 transition-transform duration-700 ease-out group-hover/art:scale-105" viewBox="0 0 400 300" fill="none">
+          <path d="M124 78H162M124 150H162M124 222H162M244 150H276" stroke="#C8F169" strokeWidth="1.5" strokeDasharray="4 4" />
+          <circle cx="143" cy="78" r="3" fill="#C8F169" />
+          <circle cx="143" cy="150" r="3" fill="#C8F169" />
+          <circle cx="143" cy="222" r="3" fill="#C8F169" />
+
+          <rect x="34" y="56" width="90" height="44" fill="#1E211B" stroke="#34382E" />
+          <text x="45" y="75" fill="#F0F0E9" fontSize="9" fontFamily="DM Mono">BRAND 01</text>
+          <text x="45" y="90" fill="#92958A" fontSize="8" fontFamily="DM Mono">2,500 UNITS</text>
+          <rect x="34" y="128" width="90" height="44" fill="#1E211B" stroke="#34382E" />
+          <text x="45" y="147" fill="#F0F0E9" fontSize="9" fontFamily="DM Mono">BRAND 02</text>
+          <text x="45" y="162" fill="#92958A" fontSize="8" fontFamily="DM Mono">3,000 UNITS</text>
+          <rect x="34" y="200" width="90" height="44" fill="#1E211B" stroke="#34382E" />
+          <text x="45" y="219" fill="#F0F0E9" fontSize="9" fontFamily="DM Mono">BRAND 03</text>
+          <text x="45" y="234" fill="#92958A" fontSize="8" fontFamily="DM Mono">4,500 UNITS</text>
+
+          <rect x="162" y="109" width="82" height="82" fill="#1E211B" stroke="#C8F169" />
+          <text x="177" y="139" fill="#C8F169" fontSize="8" fontFamily="DM Mono">SHARED</text>
+          <text x="172" y="154" fill="#F0F0E9" fontSize="8" fontFamily="DM Mono">SPECIFICATION</text>
+          <path d="M180 169H226" stroke="#34382E" />
+          <text x="181" y="181" fill="#92958A" fontSize="8" fontFamily="DM Mono">10K BATCH</text>
+
+          <rect x="276" y="109" width="90" height="82" fill="#1E211B" stroke="#34382E" />
+          <path d="M291 143L321 124L351 143V168H291V143Z" stroke="#F0F0E9" strokeOpacity="0.7" />
+          <path d="M303 168V148H315V168M327 148H340V157H327Z" stroke="#C8F169" />
+          <text x="300" y="183" fill="#92958A" fontSize="8" fontFamily="DM Mono">FACTORY RUN</text>
+          <text x="136" y="270" fill="#92958A" fontSize="9" fontFamily="DM Mono">MULTIPLE BRANDS / ONE COORDINATED BATCH</text>
         </svg>
       )}
 
@@ -549,7 +603,7 @@ export default function App() {
             <div className="lg:col-span-6 bg-[#171915] p-6 sm:p-8 border border-[#34382E] space-y-4">
               <div className="flex items-center justify-between border-b border-[#34382E] pb-3">
                 <span className="font-mono text-xs text-[#92958A] uppercase tracking-widest">// FEATURED DIRECTORY</span>
-                <span className="font-mono text-xs text-[#C8F169]">05 PROJECTS</span>
+                <span className="font-mono text-xs text-[#C8F169]">06 PROJECTS</span>
               </div>
               <ul className="divide-y divide-[#34382E]/60 font-mono text-xs sm:text-sm">
                 {PROJECTS_DATA.map((proj) => (
@@ -645,7 +699,7 @@ export default function App() {
               </h2>
             </div>
             <p className="font-mono text-xs text-[#92958A] max-w-xs">
-              05 VERIFIED PROJECTS FEATURING CONCEPTUAL TECHNICAL ARTWORK & FULL CASE STUDY SPECS.
+              06 VERIFIED PROJECTS FEATURING CONCEPTUAL TECHNICAL ARTWORK & FULL CASE STUDY SPECS.
             </p>
           </div>
 
@@ -713,6 +767,16 @@ export default function App() {
                         >
                           INSPECT CASE STUDY <ArrowRight className="w-4 h-4" />
                         </button>
+                        {project.id === 'packpool' && (
+                          <a
+                            href="https://github.com/rayen01mhamdi/packpool"
+                            target="_blank"
+                            rel="noopener noreferrer"
+                            className="px-5 py-2.5 border border-[#34382E] text-[#F0F0E9] font-mono text-xs font-bold tracking-wider uppercase flex items-center gap-2 hover:border-[#C8F169] hover:text-[#C8F169] transition-colors"
+                          >
+                            VIEW REPOSITORY <ExternalLink className="w-4 h-4" />
+                          </a>
+                        )}
                       </div>
 
                     </div>
