@@ -17,8 +17,31 @@ import {
 
 const PROJECTS_DATA = [
   {
-    id: 'saaideni',
+    id: 'packpool',
     number: '01',
+    title: 'PACKPOOL',
+    alias: 'COLLECTIVE MANUFACTURING',
+    subtitle: 'B2B Collective Packaging Production Platform',
+    status: 'ACTIVE DEVELOPMENT — PUBLIC REPOSITORY',
+    category: 'Full-Stack B2B SaaS & Industrial Collaboration',
+    year: '2026',
+    brief: 'A B2B platform that helps small businesses combine compatible packaging demand into shared factory production runs.',
+    stack: ['React', 'TypeScript', 'Vite', 'Java 25', 'Spring Boot', 'GraphQL', 'PostgreSQL', 'Flyway'],
+    problem: 'Independent brands can struggle with factory minimums and high per-unit costs, while manufacturers need consolidated demand and clear technical specifications.',
+    solution: 'PackPool organizes compatible packaging requirements into production pools that track shared specifications, participant quantities, target volumes, factory approvals, and volume-based price tiers.',
+    contribution: 'Designed and built the full-stack application, including its trilingual responsive interface, Java GraphQL API, authentication flows, and PostgreSQL-backed domain model.',
+    keyFeatures: [
+      'Shared Production Pools — Combine compatible demand across brands while preserving each brand’s identity.',
+      'Structured Specifications — Capture materials, dimensions, printing, and finishing details for factory review.',
+      'Volume Tiers & Factory Workflow — Track target quantities, factory approvals, and per-unit price tiers.',
+      'Role-Aware Workspaces — Provide separate workflows for businesses, factory managers, and administrators.',
+      'Trilingual UX — Responsive interface in Tunisian Arabic, English, and French, with RTL support.'
+    ],
+    artworkType: 'POOL_NETWORK'
+  },
+  {
+    id: 'saaideni',
+    number: '02',
     title: 'SAAIDENI',
     alias: 'SILENT SIGNAL',
     subtitle: 'Offline Emergency Communication Android Application',
@@ -40,7 +63,7 @@ const PROJECTS_DATA = [
   },
   {
     id: 'quimbielle',
-    number: '02',
+    number: '03',
     title: 'QUIMBIELLE',
     alias: 'COMMERCIAL PAPER PLATFORM',
     subtitle: 'Commercial Paper Digitisation & Workflow Platform',
@@ -62,7 +85,7 @@ const PROJECTS_DATA = [
   },
   {
     id: 'machine-maintenance',
-    number: '03',
+    number: '04',
     title: 'MACHINE MAINTENANCE',
     alias: 'INDUSTRIAL MMS',
     subtitle: 'Industrial Maintenance Management System',
@@ -84,7 +107,7 @@ const PROJECTS_DATA = [
   },
   {
     id: 'medece',
-    number: '04',
+    number: '05',
     title: 'MEDECE',
     alias: 'SCIENTIFIC PUBLISHING',
     subtitle: 'Scientific Community & Content Management Platform',
@@ -106,7 +129,7 @@ const PROJECTS_DATA = [
   },
   {
     id: 'meteona',
-    number: '05',
+    number: '06',
     title: 'METEONA',
     alias: 'WEATHER DASHBOARD',
     subtitle: 'Weather Intelligence & Geolocation Dashboard',
@@ -125,29 +148,6 @@ const PROJECTS_DATA = [
       'Responsive Dashboard Grid — Desktop-first analytics layout adapted for tablet and mobile viewports.'
     ],
     artworkType: 'ISOBAR_CONTOUR'
-  },
-  {
-    id: 'packpool',
-    number: '06',
-    title: 'PACKPOOL',
-    alias: 'COLLECTIVE MANUFACTURING',
-    subtitle: 'B2B Collective Packaging Production Platform',
-    status: 'ACTIVE DEVELOPMENT — PUBLIC REPOSITORY',
-    category: 'Full-Stack B2B SaaS & Industrial Collaboration',
-    year: '2026',
-    brief: 'A B2B platform that helps small businesses combine compatible packaging demand into shared factory production runs.',
-    stack: ['React', 'TypeScript', 'Vite', 'Java 25', 'Spring Boot', 'GraphQL', 'PostgreSQL', 'Flyway'],
-    problem: 'Independent brands can struggle with factory minimums and high per-unit costs, while manufacturers need consolidated demand and clear technical specifications.',
-    solution: 'PackPool organizes compatible packaging requirements into production pools that track shared specifications, participant quantities, target volumes, factory approvals, and volume-based price tiers.',
-    contribution: 'Designed and built the full-stack application, including its trilingual responsive interface, Java GraphQL API, authentication flows, and PostgreSQL-backed domain model.',
-    keyFeatures: [
-      'Shared Production Pools — Combine compatible demand across brands while preserving each brand’s identity.',
-      'Structured Specifications — Capture materials, dimensions, printing, and finishing details for factory review.',
-      'Volume Tiers & Factory Workflow — Track target quantities, factory approvals, and per-unit price tiers.',
-      'Role-Aware Workspaces — Provide separate workflows for businesses, factory managers, and administrators.',
-      'Trilingual UX — Responsive interface in Tunisian Arabic, English, and French, with RTL support.'
-    ],
-    artworkType: 'POOL_NETWORK'
   }
 ];
 
