@@ -37,7 +37,8 @@ const PROJECTS_DATA = [
       'Role-Aware Workspaces — Provide separate workflows for businesses, factory managers, and administrators.',
       'Trilingual UX — Responsive interface in Tunisian Arabic, English, and French, with RTL support.'
     ],
-    artworkType: 'POOL_NETWORK'
+    artworkType: 'POOL_NETWORK',
+    liveUrl: null
   },
   {
     id: 'saaideni',
@@ -59,7 +60,8 @@ const PROJECTS_DATA = [
       'Localized Text Pairs — Instant dual-language displaying (User native language + Target country language).',
       'Privacy-First Design — Zero user data leaves the device; no account registration required.'
     ],
-    artworkType: 'COMPASS_RADIUS'
+    artworkType: 'COMPASS_RADIUS',
+    liveUrl: null
   },
   {
     id: 'quimbielle',
@@ -81,7 +83,8 @@ const PROJECTS_DATA = [
       'Relational Audit Trail — PostgreSQL schema managed via Prisma for complete transaction history.',
       'Automated Document Generation — Instant vector PDF output formatted to legal financial specs.'
     ],
-    artworkType: 'BLUEPRINT_GRID'
+    artworkType: 'BLUEPRINT_GRID',
+    liveUrl: null
   },
   {
     id: 'machine-maintenance',
@@ -103,7 +106,8 @@ const PROJECTS_DATA = [
       'JWT Authentication & Roles — Secure session handling for engineers, technicians, and managers.',
       'Historical Repair Logs — Queryable record of all replaced parts and downtime durations.'
     ],
-    artworkType: 'GEAR_NODE'
+    artworkType: 'GEAR_NODE',
+    liveUrl: null
   },
   {
     id: 'medece',
@@ -125,7 +129,8 @@ const PROJECTS_DATA = [
       'Author Account Management — Secure article draft, edit, and publishing state control.',
       'Protected API Routes — Middleware verification for content submission and moderation.'
     ],
-    artworkType: 'EDITORIAL_MATRIX'
+    artworkType: 'EDITORIAL_MATRIX',
+    liveUrl: null
   },
   {
     id: 'meteona',
@@ -147,7 +152,54 @@ const PROJECTS_DATA = [
       'Laravel API Gateway — Backend caching and normalization of external meteorological feeds.',
       'Responsive Dashboard Grid — Desktop-first analytics layout adapted for tablet and mobile viewports.'
     ],
-    artworkType: 'ISOBAR_CONTOUR'
+    artworkType: 'ISOBAR_CONTOUR',
+    liveUrl: null
+  },
+  {
+    id: 'velvora-orders-tracker',
+    number: '07',
+    title: 'VELVORA ORDERS TRACKER',
+    alias: 'ORDER OPERATIONS DASHBOARD',
+    subtitle: 'Local Order & Sales Management Tool',
+    status: 'PRIVATE LOCAL TOOL — NOT PUBLICLY HOSTED',
+    category: 'E-commerce Operations',
+    year: '2026',
+    brief: 'A lightweight browser-based dashboard for managing Velvora orders from WhatsApp and social channels, monitoring fulfillment, and reviewing sales activity.',
+    stack: ['HTML5', 'CSS3', 'JavaScript', 'Browser Local Storage'],
+    problem: 'Orders arriving through WhatsApp and social channels need a simple way to track fulfillment, sales, and customer follow-up without a full commerce backend.',
+    solution: 'Created a standalone order dashboard for manual or message-based order entry, status updates, performance summaries, and portable data backup.',
+    contribution: 'Implemented a responsive single-file tool with order intake, fulfillment controls, sales metrics, channel summaries, and browser-local persistence.',
+    keyFeatures: [
+      'Order Intake — Parse WhatsApp order messages or enter customer and order details manually.',
+      'Fulfillment Workflow — Track orders through New, Confirmed, Shipped, Delivered, and Returned.',
+      'Sales Dashboard — Review order totals, revenue, average order value, completion rates, and sales by channel.',
+      'Data Portability — Export order data for Excel and copy or restore JSON backups.'
+    ],
+    artworkType: 'ORDER_PIPELINE',
+    liveUrl: null
+  },
+  {
+    id: 'velvora-kallista-storefront',
+    number: '08',
+    title: 'VELVORA KALLISTA',
+    alias: 'DIRECT-TO-CONSUMER STOREFRONT',
+    subtitle: 'Kallista Eau de Parfum E-commerce Storefront',
+    status: 'LIVE STOREFRONT',
+    category: 'E-commerce / Brand Platform',
+    year: '2026',
+    brief: 'A product-focused storefront for Velvora’s Kallista Eau de Parfum, with product details, brand storytelling, and cash-on-delivery ordering across Tunisia.',
+    stack: ['Product Catalog', 'WhatsApp Ordering', 'Cash on Delivery'],
+    problem: 'A small fragrance brand needs a clear online home to present its product and make ordering straightforward for customers across Tunisia.',
+    solution: 'Built a focused product experience for Kallista with fragrance and brand information, a guided order form, WhatsApp order handoff, and cash-on-delivery details.',
+    contribution: 'Created the Velvora storefront experience and connected the product order form to WhatsApp-based ordering.',
+    keyFeatures: [
+      'Product Presentation — Kallista Eau de Parfum details, 50 ml size, and 85 TND price.',
+      'Brand Storytelling — Dedicated sections for the Velvora workshop, founder, and product inspiration.',
+      'Guided Order Form — Capture customer name, governorate, and bottle quantity.',
+      'WhatsApp & Delivery — Send orders through WhatsApp with cash on delivery across Tunisia.'
+    ],
+    artworkType: 'ECOMMERCE_BOTTLE',
+    liveUrl: 'https://velvoratestkalista.netlify.app'
   }
 ];
 
@@ -330,10 +382,52 @@ const ProjectArtwork = ({ type, title }: { type: string; title: string }) => {
         </svg>
       )}
 
+      {type === 'ORDER_PIPELINE' && (
+        <svg className="w-full h-full max-h-[380px] p-6 transition-transform duration-700 ease-out group-hover/art:scale-105" viewBox="0 0 400 300" fill="none">
+          <rect x="45" y="38" width="310" height="224" fill="#1E211B" stroke="#34382E" />
+          <rect x="62" y="57" width="82" height="42" stroke="#C8F169" />
+          <rect x="159" y="57" width="82" height="42" stroke="#34382E" />
+          <rect x="256" y="57" width="82" height="42" stroke="#34382E" />
+          <text x="70" y="74" fill="#92958A" fontSize="8" fontFamily="DM Mono">ORDERS</text>
+          <text x="70" y="90" fill="#F0F0E9" fontSize="13" fontFamily="DM Mono">TOTAL</text>
+          <text x="167" y="74" fill="#92958A" fontSize="8" fontFamily="DM Mono">STATUS</text>
+          <text x="264" y="74" fill="#92958A" fontSize="8" fontFamily="DM Mono">CHANNEL</text>
+          <line x1="62" y1="119" x2="338" y2="119" stroke="#34382E" />
+          <line x1="62" y1="151" x2="338" y2="151" stroke="#34382E" />
+          <line x1="62" y1="183" x2="338" y2="183" stroke="#34382E" />
+          <line x1="62" y1="215" x2="338" y2="215" stroke="#34382E" />
+          <circle cx="174" cy="135" r="4" fill="#C8F169" />
+          <circle cx="174" cy="167" r="4" fill="#92958A" />
+          <circle cx="174" cy="199" r="4" fill="#F0F0E9" />
+          <text x="190" y="139" fill="#92958A" fontSize="9" fontFamily="DM Mono">NEW</text>
+          <text x="190" y="171" fill="#92958A" fontSize="9" fontFamily="DM Mono">SHIPPED</text>
+          <text x="190" y="203" fill="#92958A" fontSize="9" fontFamily="DM Mono">DELIVERED</text>
+          <text x="62" y="247" fill="#C8F169" fontSize="9" fontFamily="DM Mono">LOCAL ORDER OPERATIONS</text>
+        </svg>
+      )}
+
+      {type === 'ECOMMERCE_BOTTLE' && (
+        <svg className="w-full h-full max-h-[380px] p-6 transition-transform duration-700 ease-out group-hover/art:scale-105" viewBox="0 0 400 300" fill="none">
+          <circle cx="200" cy="150" r="112" stroke="#34382E" />
+          <circle cx="200" cy="150" r="88" stroke="#F0F0E9" strokeOpacity="0.2" strokeDasharray="3 5" />
+          <rect x="178" y="65" width="44" height="24" fill="#1E211B" stroke="#C8F169" />
+          <path d="M170 89H230V107L247 124V222H153V124L170 107V89Z" fill="#1E211B" stroke="#F0F0E9" strokeWidth="1.5" />
+          <rect x="163" y="151" width="74" height="42" fill="#10110F" stroke="#34382E" />
+          <text x="177" y="169" fill="#C8F169" fontSize="11" fontFamily="DM Mono">VELVORA</text>
+          <text x="179" y="183" fill="#92958A" fontSize="8" fontFamily="DM Mono">KALLISTA</text>
+          <path d="M75 143C99 119 117 112 139 110M261 110C284 113 305 124 326 146" stroke="#C8F169" strokeWidth="1" strokeDasharray="4 5" />
+          <circle cx="74" cy="144" r="4" fill="#C8F169" />
+          <circle cx="327" cy="147" r="4" fill="#C8F169" />
+          <text x="61" y="167" fill="#92958A" fontSize="8" fontFamily="DM Mono">PRODUCT</text>
+          <text x="285" y="169" fill="#92958A" fontSize="8" fontFamily="DM Mono">ORDER</text>
+          <text x="182" y="244" fill="#92958A" fontSize="9" fontFamily="DM Mono">EAU DE PARFUM / 50 ML</text>
+        </svg>
+      )}
+
       {/* Concept Badge */}
       <div className="absolute bottom-3 left-3 bg-[#10110F]/90 backdrop-blur-md px-2.5 py-1 border border-[#34382E]">
         <span className="font-mono text-[10px] text-[#92958A] tracking-wider uppercase">
-          CONCEPTUAL STUDY // {title}
+          PROJECT VISUAL // {title}
         </span>
       </div>
     </div>
@@ -603,7 +697,7 @@ export default function App() {
             <div className="lg:col-span-6 bg-[#171915] p-6 sm:p-8 border border-[#34382E] space-y-4">
               <div className="flex items-center justify-between border-b border-[#34382E] pb-3">
                 <span className="font-mono text-xs text-[#92958A] uppercase tracking-widest">// FEATURED DIRECTORY</span>
-                <span className="font-mono text-xs text-[#C8F169]">06 PROJECTS</span>
+                <span className="font-mono text-xs text-[#C8F169]">08 PROJECTS</span>
               </div>
               <ul className="divide-y divide-[#34382E]/60 font-mono text-xs sm:text-sm">
                 {PROJECTS_DATA.map((proj) => (
@@ -699,7 +793,7 @@ export default function App() {
               </h2>
             </div>
             <p className="font-mono text-xs text-[#92958A] max-w-xs">
-              06 VERIFIED PROJECTS FEATURING CONCEPTUAL TECHNICAL ARTWORK & FULL CASE STUDY SPECS.
+              08 PROJECTS FEATURING TECHNICAL ARTWORK & CASE STUDY DETAILS.
             </p>
           </div>
 
@@ -761,22 +855,34 @@ export default function App() {
                           STATUS: <strong className="text-[#F0F0E9] font-normal">{project.status}</strong>
                         </span>
                         
-                        <button
-                          onClick={() => setSelectedProject(project)}
-                          className="px-5 py-2.5 bg-[#C8F169] text-[#10110F] font-mono text-xs font-bold tracking-wider uppercase flex items-center gap-2 hover:bg-[#e0ff88] transition-colors"
-                        >
-                          INSPECT CASE STUDY <ArrowRight className="w-4 h-4" />
-                        </button>
-                        {project.id === 'packpool' && (
-                          <a
-                            href="https://github.com/rayen01mhamdi/packpool"
-                            target="_blank"
-                            rel="noopener noreferrer"
-                            className="px-5 py-2.5 border border-[#34382E] text-[#F0F0E9] font-mono text-xs font-bold tracking-wider uppercase flex items-center gap-2 hover:border-[#C8F169] hover:text-[#C8F169] transition-colors"
+                        <div className="flex flex-wrap items-center gap-3">
+                          {project.liveUrl && (
+                            <a
+                              href={project.liveUrl}
+                              target="_blank"
+                              rel="noopener noreferrer"
+                              className="px-4 py-2.5 border border-[#34382E] text-[#F0F0E9] font-mono text-xs font-bold tracking-wider uppercase flex items-center gap-2 hover:border-[#C8F169] hover:text-[#C8F169] transition-colors"
+                            >
+                              LIVE WEBSITE <ExternalLink className="w-4 h-4" />
+                            </a>
+                          )}
+                          {project.id === 'packpool' && (
+                            <a
+                              href="https://github.com/rayen01mhamdi/packpool"
+                              target="_blank"
+                              rel="noopener noreferrer"
+                              className="px-5 py-2.5 border border-[#34382E] text-[#F0F0E9] font-mono text-xs font-bold tracking-wider uppercase flex items-center gap-2 hover:border-[#C8F169] hover:text-[#C8F169] transition-colors"
+                            >
+                              VIEW REPOSITORY <ExternalLink className="w-4 h-4" />
+                            </a>
+                          )}
+                          <button
+                            onClick={() => setSelectedProject(project)}
+                            className="px-5 py-2.5 bg-[#C8F169] text-[#10110F] font-mono text-xs font-bold tracking-wider uppercase flex items-center gap-2 hover:bg-[#e0ff88] transition-colors"
                           >
-                            VIEW REPOSITORY <ExternalLink className="w-4 h-4" />
-                          </a>
-                        )}
+                            INSPECT CASE STUDY <ArrowRight className="w-4 h-4" />
+                          </button>
+                        </div>
                       </div>
 
                     </div>
@@ -1059,6 +1165,16 @@ export default function App() {
               <p className="font-mono text-xs sm:text-sm text-[#C8F169] uppercase">
                 {selectedProject.subtitle}
               </p>
+              {selectedProject.liveUrl && (
+                <a
+                  href={selectedProject.liveUrl}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="inline-flex items-center gap-2 pt-2 font-mono text-xs text-[#C8F169] hover:text-[#e0ff88] transition-colors"
+                >
+                  OPEN LIVE WEBSITE <ExternalLink className="w-4 h-4" />
+                </a>
+              )}
             </div>
 
             {/* Project Artwork Representation */}
@@ -1111,7 +1227,7 @@ export default function App() {
 
             {/* Stack Tags */}
             <div className="space-y-3 pt-4 border-t border-[#34382E]">
-              <h3 className="font-mono text-xs text-[#C8F169] uppercase font-bold">// FULL TECHNOLOGY STACK</h3>
+              <h3 className="font-mono text-xs text-[#C8F169] uppercase font-bold">// TECHNOLOGY & PLATFORM CAPABILITIES</h3>
               <div className="flex flex-wrap gap-2">
                 {selectedProject.stack.map((tech) => (
                   <span key={tech} className="px-3 py-1 bg-[#1E211B] border border-[#34382E] font-mono text-xs text-[#F0F0E9]">
