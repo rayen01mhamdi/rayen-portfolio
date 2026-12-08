@@ -189,6 +189,29 @@ const PROJECTS_DATA = [
     ],
     artworkType: 'ECOMMERCE_BOTTLE',
     liveUrl: 'https://velvoratestkalista.netlify.app'
+  },
+  {
+    id: 'jibi-finance-manager',
+    number: '08',
+    title: 'JIBI',
+    alias: 'SMART PERSONAL FINANCE MANAGER',
+    subtitle: 'Personal Finance Management GraphQL API',
+    status: 'BACKEND IN DEVELOPMENT',
+    category: 'Backend Engineering / FinTech',
+    year: '2026',
+    brief: 'A Spring Boot GraphQL backend foundation for personal finance accounts, with user authentication and a relational schema for transactions and budgets.',
+    stack: ['Java 21', 'Spring Boot', 'GraphQL', 'Spring Security', 'JWT', 'Spring Data JPA', 'MySQL', 'Flyway'],
+    problem: 'A personal finance application needs secure user access, organized accounts, and a consistent data model for financial records and budgets.',
+    solution: 'Implemented authentication and account-management GraphQL operations with JWT-based security, plus Flyway migrations for users, accounts, categories, transactions, and budgets.',
+    contribution: 'Built the backend foundation across authentication, account operations, persistence, security configuration, and database migrations.',
+    keyFeatures: [
+      'JWT Authentication — Register and login operations return signed authentication tokens.',
+      'Account Management — Create, view, update, and deactivate personal accounts.',
+      'Finance Data Model — MySQL migrations define users, accounts, categories, transactions, and budget allocations.',
+      'Integration Testing — Authentication flows are covered by Spring Boot integration tests.'
+    ],
+    artworkType: 'FINANCE_LEDGER',
+    liveUrl: null
   }
 ];
 
@@ -379,6 +402,29 @@ const ProjectArtwork = ({ type, title }) => {
           <text x="61" y="167" fill="#92958A" fontSize="8" fontFamily="DM Mono">PRODUCT</text>
           <text x="285" y="169" fill="#92958A" fontSize="8" fontFamily="DM Mono">ORDER</text>
           <text x="182" y="244" fill="#92958A" fontSize="9" fontFamily="DM Mono">EAU DE PARFUM / 50 ML</text>
+        </svg>
+      )}
+
+      {type === 'FINANCE_LEDGER' && (
+        <svg className="w-full h-full max-h-[380px] p-6 transition-transform duration-700 ease-out group-hover/art:scale-105" viewBox="0 0 400 300" fill="none">
+          <rect x="42" y="36" width="316" height="228" fill="#1E211B" stroke="#34382E" />
+          <text x="60" y="61" fill="#C8F169" fontSize="10" fontFamily="DM Mono">JIBI / FINANCE OVERVIEW</text>
+          <rect x="60" y="78" width="84" height="47" stroke="#34382E" />
+          <rect x="158" y="78" width="84" height="47" stroke="#34382E" />
+          <rect x="256" y="78" width="84" height="47" stroke="#34382E" />
+          <text x="70" y="96" fill="#92958A" fontSize="8" fontFamily="DM Mono">ACCOUNTS</text>
+          <text x="70" y="114" fill="#F0F0E9" fontSize="12" fontFamily="DM Mono">BALANCE</text>
+          <text x="168" y="96" fill="#92958A" fontSize="8" fontFamily="DM Mono">BUDGETS</text>
+          <text x="266" y="96" fill="#92958A" fontSize="8" fontFamily="DM Mono">CURRENCY</text>
+          <line x1="60" y1="145" x2="340" y2="145" stroke="#34382E" />
+          <text x="60" y="164" fill="#92958A" fontSize="8" fontFamily="DM Mono">RECENT ACTIVITY</text>
+          <circle cx="69" cy="184" r="4" fill="#C8F169" />
+          <circle cx="69" cy="208" r="4" fill="#92958A" />
+          <circle cx="69" cy="232" r="4" fill="#F0F0E9" />
+          <line x1="84" y1="184" x2="270" y2="184" stroke="#92958A" strokeOpacity="0.5" />
+          <line x1="84" y1="208" x2="300" y2="208" stroke="#92958A" strokeOpacity="0.35" />
+          <line x1="84" y1="232" x2="250" y2="232" stroke="#92958A" strokeOpacity="0.25" />
+          <text x="294" y="164" fill="#C8F169" fontSize="8" fontFamily="DM Mono">TND</text>
         </svg>
       )}
 
@@ -655,7 +701,7 @@ export default function App() {
             <div className="lg:col-span-6 bg-[#171915] p-6 sm:p-8 border border-[#34382E] space-y-4">
               <div className="flex items-center justify-between border-b border-[#34382E] pb-3">
                 <span className="font-mono text-xs text-[#92958A] uppercase tracking-widest">// FEATURED DIRECTORY</span>
-                <span className="font-mono text-xs text-[#C8F169]">07 PROJECTS</span>
+                <span className="font-mono text-xs text-[#C8F169]">08 PROJECTS</span>
               </div>
               <ul className="divide-y divide-[#34382E]/60 font-mono text-xs sm:text-sm">
                 {PROJECTS_DATA.map((proj) => (
@@ -751,7 +797,7 @@ export default function App() {
               </h2>
             </div>
             <p className="font-mono text-xs text-[#92958A] max-w-xs">
-              07 PROJECTS FEATURING TECHNICAL ARTWORK & CASE STUDY DETAILS.
+              08 PROJECTS FEATURING TECHNICAL ARTWORK & CASE STUDY DETAILS.
             </p>
           </div>
 
