@@ -15,6 +15,13 @@ import {
 
 // --- DATA STRUCTURES & VERIFIED CV CONTENT ---
 
+const PROJECT_REPOSITORIES: Record<string, string> = {
+  packpool: 'https://github.com/rayen01mhamdi/packpool',
+  'velvora-orders-tracker': 'https://github.com/rayen01mhamdi/velvora-orders-tracker',
+  'velvora-kallista-storefront': 'https://github.com/rayen01mhamdi/velvora-kallista-storefront',
+  'jibi-finance-manager': 'https://github.com/rayen01mhamdi/jibi'
+};
+
 const PROJECTS_DATA = [
   {
     id: 'packpool',
@@ -161,7 +168,7 @@ const PROJECTS_DATA = [
     title: 'VELVORA ORDERS TRACKER',
     alias: 'ORDER OPERATIONS DASHBOARD',
     subtitle: 'Local Order & Sales Management Tool',
-    status: 'PRIVATE LOCAL TOOL — NOT PUBLICLY HOSTED',
+    status: 'PUBLIC SOURCE REPOSITORY — LOCAL DATA',
     category: 'E-commerce Operations',
     year: '2026',
     brief: 'A lightweight browser-based dashboard for managing Velvora orders from WhatsApp and social channels, monitoring fulfillment, and reviewing sales activity.',
@@ -912,9 +919,9 @@ export default function App() {
                               LIVE WEBSITE <ExternalLink className="w-4 h-4" />
                             </a>
                           )}
-                          {project.id === 'packpool' && (
+                          {PROJECT_REPOSITORIES[project.id] && (
                             <a
-                              href="https://github.com/rayen01mhamdi/packpool"
+                              href={PROJECT_REPOSITORIES[project.id]}
                               target="_blank"
                               rel="noopener noreferrer"
                               className="px-5 py-2.5 border border-[#34382E] text-[#F0F0E9] font-mono text-xs font-bold tracking-wider uppercase flex items-center gap-2 hover:border-[#C8F169] hover:text-[#C8F169] transition-colors"

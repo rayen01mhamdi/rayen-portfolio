@@ -6,15 +6,17 @@ Personal portfolio built with React, TypeScript, Vite, and Tailwind CSS.
 
 - **Velvora Kallista** — E-commerce storefront for Kallista Eau de Parfum, with
   product storytelling and WhatsApp ordering with cash on delivery in Tunisia.
-  [Visit the live storefront](https://velvoratestkalista.netlify.app).
-- **Velvora Orders Tracker** — Private, browser-based order dashboard for
+  [Source repository](https://github.com/rayen01mhamdi/velvora-kallista-storefront) ·
+  [Live storefront](https://velvoratestkalista.netlify.app).
+- **Velvora Orders Tracker** — Public source for a browser-based order dashboard for
   WhatsApp and social-channel orders, fulfillment statuses, sales summaries,
-  and data backups. It stores order data locally in the browser and is not
-  publicly hosted.
+  and data backups. Order data stays in the browser; the app is not hosted.
+  [Source repository](https://github.com/rayen01mhamdi/velvora-orders-tracker).
 - **Jibi** — Personal-finance backend in development, built with Java 21,
   Spring Boot, GraphQL, JWT authentication, Spring Data JPA, MySQL, and Flyway.
   Includes authentication and account-management APIs and a database schema
   for transactions and budgets.
+  [Source repository](https://github.com/rayen01mhamdi/jibi).
 
 ## Local development
 
